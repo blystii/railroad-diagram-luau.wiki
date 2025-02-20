@@ -1,5 +1,3 @@
-railroad-diagram-luau wiki
-
 [Home](Home)
 
 [Installation](Installation)
