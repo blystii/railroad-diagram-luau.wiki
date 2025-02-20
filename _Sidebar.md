@@ -1,7 +1,11 @@
-# railroad-diagram-luau wiki
+railroad-diagram-luau wiki
 
-- [Home](Home)
-- [Installation](Installation)
-- [Methods](Methods)
-- [Directions](Directions)
-- [Examples](Examples)
+[Home](Home)
+
+[Installation](Installation)
+
+[Methods](Methods)
+
+[Directions](Directions)
+
+[Examples](Examples)
