@@ -49,7 +49,7 @@ Creates a new line connecting `n1` and `n2`.
 
 - `n1: Terminal | NonTerminal` The node to connect from.
 - `n2: Terminal | NonTerminal` The node to connect to.
-- `direction: string` The direction of the line (for more information go to [directions](https://github.com/blystii-railroad-diagram-luau/wiki/Directions)) (default `"s"`).
+- `direction: string` The direction of the line (for more information go to [directions](https://github.com/blystii/railroad-diagram-luau/wiki/C.-Directions)) (default `"s"`).
 - `length: string` Repeats `direction` `length` times (default `1`).
 
 <h3>Returns</h3>
